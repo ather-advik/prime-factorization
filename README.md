@@ -1,18 +1,26 @@
 # prime-factorization
 
-Factor a positive integer by trial division with multiplicities.
+Return the prime factorization of a positive integer as prime/exponent pairs.
 
-Category: Mathematics. 
+## Python API
 
-## Run
+```python
+from prime_factorization import solve
+factors = solve(n)
+```
 
-`python -m unittest discover -s tests -v`
+The result is a list of `(prime, exponent)` tuples in ascending prime order. For `n = 1`, the list is empty. The implementation uses trial division, so runtime grows with the size of the input.
 
-From the repository root in PowerShell, run:
+```python
+from prime_factorization import solve
+print(solve(360))  # [(2, 3), (3, 2), (5, 1)]
+```
+
+`n` must be a positive integer.
+
+## Tests
 
 ```powershell
 $env:PYTHONPATH = "src"
 py -m unittest discover -s tests -v
 ```
-
-Import the project-specific `solve` function from the package named in its source folder. The test file contains the verified reference input and expected result.
