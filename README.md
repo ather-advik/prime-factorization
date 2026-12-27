@@ -2,7 +2,7 @@
 
 Factor a positive integer by trial division with multiplicities.
 
-Category: Mathematics. Experimental educational software; AI assistance was used.
+Category: Mathematics. 
 
 ## Run
 
